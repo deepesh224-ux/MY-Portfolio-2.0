@@ -1,0 +1,136 @@
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  position: relative;
+  background-color: rgb(6, 0, 16);
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+.profile-swap-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 3rem 1rem;
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.profile-card {
+  width: 320px;
+  min-width: 220px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.04);
+  padding: 1.5rem;
+  border-radius: 16px;
+  text-align: center;
+  color: rgb(177, 158, 239);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  box-sizing: border-box;
+}
+
+.profile-avatar {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border: 2px solid rgba(255,255,255,0.08);
+}
+
+.profile-name {
+  margin: 0.25rem 0;
+  font-size: 1.25rem;
+}
+
+.profile-bio {
+  font-size: 0.95rem;
+  color: rgb(177, 158, 239);
+}
+
+.profile-links {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.profile-link {
+  color: rgb(177, 158, 239);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.cardswap-wrapper {
+  flex: 1 1 520px;
+  max-width: 740px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  box-sizing: border-box;
+  min-width: 300px;
+}
+
+.cardswap-wrapper .card-swap-container {
+  margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+  .profile-swap-row {
+    flex-direction: column;
+    align-items: center;
+  }
+  .cardswap-wrapper {
+    width: 100%;
+  }
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.mb-0,
+.mb-0 p {
+  margin: 0 !important;
+  margin-bottom: 0 !important;
+  margin-top: 0 !important;
+  padding: 0 !important;
+  line-height: 1 !important;
+}
