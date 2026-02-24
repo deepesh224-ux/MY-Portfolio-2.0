@@ -100,7 +100,7 @@ function App() {
 
             <div style={{ margin: 0, marginBottom: 0, padding: 0, lineHeight: 1 }}>
               <BlurText
-                text="Who Am I?"
+                text="Who I Am?"
                 delay={150}
                 animateBy="words"
                 direction="top"
